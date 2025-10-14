@@ -1,0 +1,11 @@
+name: playground
+description: A Dart playground project for demonstrating tree traversal with bunny family
+version: 1.0.0
+publish_to: 'none' 
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dev_dependencies:
+  lints: ^2.0.0
+  test: ^1.21.0
