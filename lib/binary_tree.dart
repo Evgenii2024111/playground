@@ -28,7 +28,7 @@ class BinaryNode {
         .where((child) => child != null)
         .cast<BinaryNode>()
         .toList();
-        
+
     for (var i = 0; i < children.length; i++) {
       final child = children[i];
       final newPrefix = prefix + (isTail && isRoot ? '    ' : '│   ');
